@@ -46,8 +46,10 @@ I practiced working with key-value pairs, updating values, and even counting cha
 
 ## 💻 Tools Used
 
-* Python 3
+* Python 3(Pandas,Numpy,Matplotlib)
 * VS Code
+* Excel
+* Power BI,Tableau
 
 ---
 
